@@ -2,14 +2,14 @@
 
 CODE = 'es'
 NAV_LABEL = 'Idioma'
-TITLE = 'Copia segura del DNI o pasaporte – marca de agua y tachado'
-DESC = 'Añade una marca de agua y tacha los datos personales en una copia de tu DNI o pasaporte, todo en tu navegador. No se sube nada, no se guarda nada.'
-OG_TITLE = 'Copia segura del DNI: marca de agua y tachado'
+TITLE = 'Marca de agua en el DNI o pasaporte – copia segura, gratis y sin subir nada'
+DESC = 'Pon una marca de agua en tu DNI y tacha los datos que no quieras compartir antes de enviar la copia. Todo en tu navegador: no se sube nada, no se guarda nada.'
+OG_TITLE = 'Marca de agua en el DNI: copia segura'
 OG_DESC = 'Tacha datos personales y añade una marca de agua a una copia de tu DNI o pasaporte, todo en tu navegador. Sin subidas, sin rastreadores.'
 TW_DESC = 'Tacha y pon una marca de agua a una copia de tu DNI, todo en tu navegador. Sin subidas, sin rastreadores.'
 OG_ALT = "Un pasaporte simulado con campos tachados y una marca de agua diagonal COPY, junto al titular 'Watermark your ID copy.'"
 TW_ALT = 'Un pasaporte simulado con campos tachados y una marca de agua diagonal COPY.'
-LD_NAME = 'Copia segura del DNI o pasaporte – marca de agua y tachado'
+LD_NAME = 'Marca de agua en el DNI o pasaporte – copia segura'
 LD_DESC = 'Una herramienta que funciona solo en el navegador: tacha datos personales y añade una marca de agua con finalidad y fecha a una copia de tu DNI o pasaporte. Sin subidas, sin rastreadores: tus datos nunca salen de tu dispositivo.'
 
 # (English source, translation) pairs for user-facing strings inside the <script>.
@@ -38,7 +38,7 @@ JS = [
 
 # Everything from <h1> up to (not including) </main>.
 BODY = """\
-      <h1>Copia segura de tu DNI o pasaporte</h1>
+      <h1>Pon una marca de agua en tu DNI o pasaporte</h1>
       <p class="hero-copy">
         Sube o fotografía tu DNI o pasaporte, tacha los datos personales que no quieras compartir y añade una
         marca de agua diagonal con la finalidad y la fecha, todo dentro de tu navegador.
@@ -175,7 +175,7 @@ BODY = """\
       </section>
 
       <section class="card">
-        <h2>Lo que recomienda la AEPD en España</h2>
+        <h2>Qué tachar en la copia del DNI, según la AEPD</h2>
         <p>
           La <a href="https://www.aepd.es/preguntas-frecuentes/1-tus-derechos/3-identificacion-con-dni/FAQ-0116-que-puedo-hacer-si-me-solicitan-una-copia-del-dni" target="_blank" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>
           explica qué hacer si te piden una copia del DNI. En resumen:

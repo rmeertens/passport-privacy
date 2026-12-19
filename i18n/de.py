@@ -2,14 +2,14 @@
 
 CODE = 'de'
 NAV_LABEL = 'Sprache'
-TITLE = 'Ausweiskopie: Wasserzeichen &amp; Schwärzen-Tool'
-DESC = 'Fügen Sie Wasserzeichen hinzu und schwärzen Sie persönliche Angaben auf einer Kopie Ihres Personalausweises oder Reisepasses — vollständig im Browser. Nichts wird hochgeladen, nichts gespeichert.'
-OG_TITLE = 'Ausweiskopie: Wasserzeichen &amp; Schwärzen'
+TITLE = 'Personalausweis &amp; Reisepass schwärzen – Ausweiskopie mit Wasserzeichen'
+DESC = 'Ausweiskopie schwärzen: Was Sie auf Personalausweis oder Reisepass schwärzen dürfen, und ein kostenloses Tool, das schwärzt und ein Wasserzeichen setzt — vollständig im Browser, ohne Upload.'
+OG_TITLE = 'Personalausweis schwärzen &amp; Wasserzeichen setzen'
 OG_DESC = 'Ausweiskopien lokal im Browser schwärzen und mit Wasserzeichen versehen — ohne Uploads, ohne Tracker.'
 TW_DESC = 'Ausweiskopien lokal schwärzen und mit Wasserzeichen versehen — ohne Uploads, ohne Tracker.'
 OG_ALT = 'Nachgebildeter Ausweis mit geschwärzten Feldern und diagonalem COPY-Wasserzeichen, daneben die Überschrift „Watermark your ID copy.“.'
 TW_ALT = 'Nachgebildeter Ausweis mit geschwärzten Feldern und diagonalem COPY-Wasserzeichen.'
-LD_NAME = 'Ausweiskopie: Wasserzeichen & Schwärzen'
+LD_NAME = 'Personalausweis & Reisepass schwärzen – Ausweiskopie mit Wasserzeichen'
 LD_DESC = 'Ein Browser-Tool, das persönliche Angaben auf einer Ausweiskopie schwärzt und ein Wasserzeichen mit Zweck und Datum aufbringt. Keine Uploads, keine Tracker — die Daten verlassen Ihr Gerät nicht.'
 
 # (English source, translation) pairs for user-facing strings inside the <script>.
@@ -40,9 +40,9 @@ JS = [
 
 # Everything from <h1> up to (not including) </main>.
 BODY = """\
-      <h1>Ausweiskopie: Wasserzeichen &amp; Schwärzen</h1>
+      <h1>Personalausweis oder Reisepass schwärzen</h1>
       <p class="hero-copy">
-        Laden Sie einen Scan Ihres Personalausweises oder Reisepasses hoch oder fotografieren Sie ihn, schwärzen
+        Ausweiskopie sicher machen: Laden Sie einen Scan Ihres Personalausweises (Perso) oder Reisepasses hoch oder fotografieren Sie ihn, schwärzen
         Sie die persönlichen Angaben, die Sie nicht weitergeben möchten, und versehen Sie die Kopie mit einem
         diagonalen Wasserzeichen aus Zweck und Datum — alles geschieht ausschließlich in Ihrem Browser.
       </p>
@@ -179,7 +179,7 @@ BODY = """\
       </section>
 
       <section class="card">
-        <h2>Empfehlungen deutscher Stellen</h2>
+        <h2>Was darf man auf der Ausweiskopie schwärzen?</h2>
         <p>
           Zwei Quellen geben in Deutschland die konkretesten Empfehlungen für die Weitergabe einer
           Ausweiskopie: die

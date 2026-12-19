@@ -3,7 +3,7 @@
 CODE = 'nl'
 NAV_LABEL = 'Taal'
 TITLE = 'Veilige kopie paspoort of ID-kaart – watermerk &amp; afschermen'
-DESC = 'Zet een watermerk op een kopie van je paspoort of ID-kaart en scherm je BSN en andere gegevens af — volledig in je browser. Niets wordt geüpload, niets wordt opgeslagen.'
+DESC = 'Veilige kopie paspoort maken: zet een watermerk op je paspoort of ID-kaart en scherm je BSN en andere gegevens af. Volledig in je browser — niets wordt geüpload of opgeslagen.'
 OG_TITLE = 'Veilige kopie ID-bewijs: watermerk &amp; afschermen'
 OG_DESC = 'Scherm persoonsgegevens af en zet een watermerk op een kopie van je paspoort of ID-kaart — volledig in je browser. Geen uploads, geen trackers.'
 TW_DESC = 'Scherm af en zet een watermerk op een kopie van je ID — volledig in je browser. Geen uploads, geen trackers.'
@@ -171,7 +171,7 @@ BODY = """\
       </section>
 
       <section class="card">
-        <h2>Wat de Nederlandse overheid adviseert</h2>
+        <h2>Wat afschermen op je paspoort of ID-kaart?</h2>
         <p>
           Twee officiële bronnen geven hetzelfde advies over het delen van een kopie van een Nederlands
           identiteitsbewijs:
